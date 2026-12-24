@@ -1,13 +1,12 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
   <modelVersion>4.0.0</modelVersion>
-  <groupId>io.github.sonagsabu</groupId>
+  <groupId>com.sonagsabu</groupId>
   <artifactId>tictactoe</artifactId>
   <packaging>jar</packaging>
   <version>1.0-SNAPSHOT</version>
   <name>tictactoe</name>
   <url>http://maven.apache.org</url>
-<!-- Set Java version -->
 
 <properties>
     <maven.compiler.source>8</maven.compiler.source>
@@ -29,7 +28,7 @@
                     <configuration>
                         <transformers>
                             <transformer implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
-                                <mainClass>io.github.sonagsabu.Main</mainClass>
+                                <mainClass>com.sonagsabu.Main</mainClass>
                             </transformer>
                         </transformers>
                     </configuration>
@@ -48,3 +47,4 @@
     </dependency>
   </dependencies>
 </project>
+
